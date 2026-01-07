@@ -1,0 +1,80 @@
+MANIKANDAN A
+Madurai, Tamil Nadu
+Phone: 9047432845
+Email: mani880740255@gmail.com
+LinkedIn: linkedin.com/in/manikandan-a-0223702a0
+GitHub: github.com/mani-2403
+
+═══════════════════════════════════════════════════════════════════
+
+PROFESSIONAL SUMMARY
+═══════════════════════════════════════════════════════════════════
+
+Aspiring AI and Machine Learning Engineer with hands-on experience in 
+building intelligent systems using Python, TensorFlow, and PyTorch. 
+Strong background in computer vision, deep learning, and time-series 
+prediction with a focus on real-world problem solving.
+
+
+TECHNICAL SKILLS
+═══════════════════════════════════════════════════════════════════
+
+• Programming: Python (Machine Learning, Deep Learning)
+• Frameworks: TensorFlow, Keras, PyTorch, Scikit-learn
+• Libraries: Pandas, NumPy, Matplotlib
+• Computer Vision: OpenCV, YOLO, MediaPipe
+• Time Series: GRU, Transformer
+• GUI: PyQt6
+
+
+PROJECTS
+═══════════════════════════════════════════════════════════════════
+
+AI-based Skin Cancer Disease Prediction
+Developed a deep learning model to classify multiple skin cancer types 
+using medical image datasets.
+
+AI Gaze Detection System for Workplace Monitoring
+Designed a real-time gaze tracking system to analyze attention and 
+productivity using computer vision.
+
+
+INTERNSHIP
+═══════════════════════════════════════════════════════════════════
+
+Quantanics Pvt. Ltd., Madurai
+Completed an internship in Artificial Intelligence and Machine Learning 
+with exposure to real-world datasets, model training, and deployment.
+
+
+CERTIFICATIONS
+═══════════════════════════════════════════════════════════════════
+
+• IBM – Python
+• IBM – Data Science
+• IBM – Data Analytics
+• IBM – SQL and Relational Databases
+• HackerRank – Python (Basic & Intermediate)
+• HackerRank – Problem Solving (Advanced)
+• NPTEL – Internet of Things
+• NPTEL – Industrial Internet of Things (Industry 4.0)
+• Typewriting – Junior Grade (Passed)
+
+
+EDUCATION
+═══════════════════════════════════════════════════════════════════
+
+Mangayarkarasi Higher Secondary School, Madurai
+Higher Secondary Education with specialization in Science and Mathematics
+
+
+ACHIEVEMENTS
+═══════════════════════════════════════════════════════════════════
+
+• First Prize – Thinkqathon Mini Hackathon, Mangayarkarasi College of 
+  Engineering
+• First Prize – Nexroa Project Expo, Mangayarkarasi College of Engineering
+• First Place – JAM (Just A Minute), Sethu Institute of Technology
+• Third Place – Embedded Systems using Raspberry Pi (Naan Mudhalvan & TANSAM)
+• Participant – IEEE Madras Section SAC Hub Congress
+• Participant – Aayutha Ezhuthu, MAA Madurai Vizha 2025
